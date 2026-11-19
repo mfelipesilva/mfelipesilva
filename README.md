@@ -1,7 +1,7 @@
 # Olá, eu sou Maycon! ✌️
 ## Sobre mim
 - Estudante de Análise e Desenvolvimento de Sistemas **5/6** 💻
-- Atualmente aprendendo mais sobre **HTML** ⌨️
+- Atualmente aprendendo mais sobre **Django** ⌨️
 - Colecionando certificados: **11** 📈
 - Lean Six Sigma Yellow Belt 🟡
 
