@@ -28,8 +28,8 @@
 
 ## Projetos
 
-- <a href=https://github.com/mfelipesilva/html_study>Acompanhe meu progresso em HTML!
 - <a href=https://github.com/mfelipesilva/html_study>Notas Fiscais com SQLite3
+- <a href=https://github.com/mfelipesilva/django-agenda>Agenda de Contatos com Django
 
 ## Redes e Contato
 <p>
